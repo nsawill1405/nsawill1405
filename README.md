@@ -42,10 +42,10 @@ I'm a software developer in Northern Ireland working across game development, fu
 | Project | What it does | Stack |
 |:--|:--|:--|
 | [**recall**](https://github.com/nsawill1405/recall) | Local-first memory for Python apps and AI agents. Store, search, and manage memories in a single SQLite file. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
+| [**agent-vault**](https://github.com/nsawill1405/agent-vault) | Obsidian vault of my coding rules, lessons and skills. My coding agents load it at the start of every session. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | [**dustpan**](https://github.com/nsawill1405/dustpan) | Keeps your macOS Downloads folder tidy, with rules you control and full undo. | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white) |
 | [**Whirl**](https://github.com/nsawill1405/whirl) | Free, local-first whiteboard for diagrams and sticky notes. No account, no tracking. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) |
 | [**Unity Playtest Logger**](https://github.com/nsawill1405/unity-playtest-logger) | Unity Editor window for logging bugs with annotated screenshots and console snapshots, ready to hand to a coding agent. | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white) |
-| [**Unity Debug Watch**](https://github.com/nsawill1405/unity-debug-watch) | Unity Editor window that shows live debug values for whichever object you select, including private fields and locals. | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white) |
 
 ## Tech stack
 
