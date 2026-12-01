@@ -20,7 +20,6 @@ I'm a software developer in Northern Ireland working across game development, fu
 
 - Games I've built on Roblox have reached **millions of visits**.
 - I write open-source Roblox libraries and Studio plugins: version control, custom instance types, hitboxes, pathfinding, events, and playtest logging.
-- I'm building **Orion**, an AI assistant for Roblox Studio.
 - On the side I make small native macOS utilities that fix my own daily annoyances.
 
 ## Featured projects
@@ -30,7 +29,6 @@ I'm a software developer in Northern Ireland working across game development, fu
 | Project | What it does | Stack |
 |:--|:--|:--|
 | [**RoVault**](https://github.com/nsawill1405/RoVault) | Version control for whole Roblox games from inside Studio. Syncs instances to GitHub as JSON, with pull request and terrain support. | ![Luau](https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=roblox&logoColor=white) |
-| [**Orion**](https://github.com/nsawill1405/Orion-Releases) | AI assistant for Roblox Studio that helps developers build games. Subscription based, with a generous free tier. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 | [**SignalX**](https://github.com/nsawill1405/SignalX) | Memory-safe event and messaging library with listener priorities, middleware, scoped cleanup, replay, and debugging tools. | ![Luau](https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=roblox&logoColor=white) |
 | [**Hitbox-Plus**](https://github.com/nsawill1405/Hitbox-Plus) | Spatial-query hitboxes with lag-compensation hooks, hit validation helpers, and Studio debug visualisation. | ![Luau](https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=roblox&logoColor=white) |
 | [**Pathfinding-Plus**](https://github.com/nsawill1405/Pathfinding-Plus) | Crowd-aware pathfinding for Wally with reliable replanning, humanoid navigation, and shared agent coordination. | ![Luau](https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=roblox&logoColor=white) |
@@ -74,8 +72,8 @@ I'm a software developer in Northern Ireland working across game development, fu
 ## GitHub stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nsawill1405&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nsawill1405&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api?username=nsawill1405&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nsawill1405&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" height="170" />
 </div>
 
 <div align="center">
@@ -83,7 +81,7 @@ I'm a software developer in Northern Ireland working across game development, fu
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nsawill1405&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nsawill1405&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="" width="100%" />
